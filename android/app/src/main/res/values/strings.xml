@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">VentasApp</string>
+    <string name="title_activity_main">VentasApp</string>
+    <string name="package_name">com.ventas.app</string>
+    <string name="custom_url_scheme">com.ventas.app</string>
+</resources>

@@ -1,0 +1,1 @@
+const test = [{price:1, qty:6, currency:'USD'}]; const rates = null; const getPriceInUSD = (p, c) = ? p : (c === 'VES' ? p/36 : (c === 'EUR' ? p*(39/36) : p)); console.log(test.reduce((acc, item) = + (getPriceInUSD(item.price, item.currency 
